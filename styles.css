@@ -1,0 +1,118 @@
+/* Kuromi Themed "I'm Sorry" Page - With Extra Photos */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff0f8;
+  color: #2e2a2a;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #a86dd8;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+/* HERO SECTION */
+.hero {
+  padding: 40px 20px;
+  background-color: #fbe3f5;
+}
+
+.hero img {
+  width: 200px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.hero h2 {
+  color: #a86dd8;
+  font-size: 24px;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: 0 auto;
+  color: #444;
+}
+
+/* MESSAGE */
+.message {
+  background-color: #ffffff;
+  padding: 40px 20px;
+}
+
+.message h2 {
+  color: #ff79b0;
+  font-size: 22px;
+}
+
+.message p {
+  max-width: 550px;
+  margin: 10px auto;
+  line-height: 1.6;
+}
+
+/* GALLERY */
+.gallery {
+  background-color: #fbe3f5;
+  padding: 40px 20px;
+}
+
+.gallery h2 {
+  color: #a86dd8;
+}
+
+.images img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 10px;
+  border: 3px solid #ffb6d9;
+}
+
+.images img:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* BUTTON SECTION */
+.button-section {
+  padding: 40px 20px;
+}
+
+button {
+  background-color: #a86dd8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #8b54c4;
+}
+
+/* FOOTER */
+footer {
+  background-color: #a86dd8;
+  color: white;
+  padding: 15px 0;
+  font-size: 14px;
+}
